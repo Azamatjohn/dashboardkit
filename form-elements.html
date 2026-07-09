@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Elements — DashboardKit Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <i class="bi bi-grid-1x2-fill"></i> DashboardKit
+    </div>
+    <ul class="sidebar-nav">
+      <li><a class="nav-link" href="index.html"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+
+      <div class="nav-section-title">Komponentlar</div>
+
+      <li>
+        <a class="nav-link" data-bs-toggle="collapse" href="#uiElementsMenu" role="button" aria-expanded="false" aria-controls="uiElementsMenu">
+          <i class="bi bi-grid"></i> Elements
+        </a>
+        <div class="collapse" id="uiElementsMenu">
+          <ul class="sidebar-submenu">
+            <li><a href="index.html">Basic</a></li>
+            <li><a href="#">Buttons</a></li>
+            <li><a href="#">Badges</a></li>
+            <li><a href="#">Cards</a></li>
+            <li><a href="#">Modal</a></li>
+          </ul>
+        </div>
+      </li>
+
+      <li>
+        <a class="nav-link" data-bs-toggle="collapse" href="#formsMenu" role="button" aria-expanded="true" aria-controls="formsMenu">
+          <i class="bi bi-input-cursor-text"></i> Forms
+        </a>
+        <div class="collapse show" id="formsMenu">
+          <ul class="sidebar-submenu">
+            <li><a href="form-elements.html" class="active">Form elements</a></li>
+            <li><a href="#">Input groups</a></li>
+            <li><a href="#">Checkbox &amp; radio</a></li>
+          </ul>
+        </div>
+      </li>
+
+      <li>
+        <a class="nav-link" data-bs-toggle="collapse" href="#tablesMenu" role="button" aria-expanded="false" aria-controls="tablesMenu">
+          <i class="bi bi-table"></i> Table
+        </a>
+        <div class="collapse" id="tablesMenu">
+          <ul class="sidebar-submenu">
+            <li><a href="bootstrap-table.html">Bootstrap table</a></li>
+            <li><a href="#">Data table</a></li>
+          </ul>
+        </div>
+      </li>
+
+      <div class="nav-section-title">Sahifalar</div>
+      <li><a class="nav-link" href="#"><i class="bi bi-box-arrow-in-right"></i> Kirish</a></li>
+      <li><a class="nav-link" href="#"><i class="bi bi-person-plus"></i> Ro'yxatdan o'tish</a></li>
+    </ul>
+  </aside>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- MAIN -->
+  <div class="main-wrapper">
+
+    <!-- TOPBAR -->
+    <nav class="topbar">
+      <div class="d-flex align-items-center gap-3">
+        <button class="sidebar-toggle" id="sidebarToggle"><i class="bi bi-list"></i></button>
+        <div class="topbar-search d-none d-md-block">
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-0 position-absolute" style="z-index:5;"><i class="bi bi-search text-muted"></i></span>
+            <input type="text" class="form-control ps-5" placeholder="Qidirish...">
+          </div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-icon-btn"><i class="bi bi-bell"></i><span class="badge-dot"></span></button>
+        <button class="topbar-icon-btn"><i class="bi bi-envelope"></i></button>
+        <div class="dropdown">
+          <a href="#" class="d-flex align-items-center gap-2" data-bs-toggle="dropdown">
+            <div class="user-avatar">AA</div>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Profil</a></li>
+            <li><a class="dropdown-item" href="#">Sozlamalar</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Chiqish</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>Form Elements</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Bosh sahifa</a></li>
+              <li class="breadcrumb-item"><a href="form-elements.html">Forms</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Form elements</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+
+      <div class="row">
+        <!-- Text inputs -->
+        <div class="col-12 col-xl-6">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Matn maydonlari</h2>
+              <p>Standart input turlari</p>
+            </div>
+            <div class="panel-body">
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">To'liq ism</label>
+                  <input type="text" class="form-control" placeholder="Azamatjon Abdulazizov">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Elektron pochta</label>
+                  <input type="email" class="form-control" placeholder="name@example.com">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Parol</label>
+                  <input type="password" class="form-control" placeholder="••••••••">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Xabar</label>
+                  <textarea class="form-control" rows="3" placeholder="Xabaringizni yozing..."></textarea>
+                </div>
+                <div class="mb-0">
+                  <label class="form-label">Fayl yuklash</label>
+                  <input type="file" class="form-control">
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Select / checkbox / radio / switch -->
+        <div class="col-12 col-xl-6">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Tanlov elementlari</h2>
+              <p>Select, checkbox, radio va switch</p>
+            </div>
+            <div class="panel-body">
+              <div class="mb-3">
+                <label class="form-label">Mamlakat</label>
+                <select class="form-select">
+                  <option selected>Tanlang...</option>
+                  <option>O'zbekiston</option>
+                  <option>Janubiy Koreya</option>
+                  <option>Turkiya</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label d-block">Qiziqishlar</label>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="checkbox" id="ch1" checked>
+                  <label class="form-check-label" for="ch1">Backend</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="checkbox" id="ch2">
+                  <label class="form-check-label" for="ch2">Frontend</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="checkbox" id="ch3">
+                  <label class="form-check-label" for="ch3">UI/UX</label>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label d-block">Jinsi</label>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="r1" checked>
+                  <label class="form-check-label" for="r1">Erkak</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="r2">
+                  <label class="form-check-label" for="r2">Ayol</label>
+                </div>
+              </div>
+
+              <div class="mb-2">
+                <div class="form-check form-switch">
+                  <input class="form-check-input" type="checkbox" id="sw1" checked>
+                  <label class="form-check-label" for="sw1">Email orqali xabarnoma</label>
+                </div>
+                <div class="form-check form-switch">
+                  <input class="form-check-input" type="checkbox" id="sw2">
+                  <label class="form-check-label" for="sw2">SMS orqali xabarnoma</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <!-- Input groups -->
+        <div class="col-12 col-xl-6">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Input Groups</h2>
+              <p>Qo'shimcha belgi yoki tugma bilan input</p>
+            </div>
+            <div class="panel-body">
+              <div class="input-group mb-3">
+                <span class="input-group-text"><i class="bi bi-person"></i></span>
+                <input type="text" class="form-control" placeholder="Foydalanuvchi nomi">
+              </div>
+              <div class="input-group mb-3">
+                <span class="input-group-text">$</span>
+                <input type="text" class="form-control" placeholder="0.00">
+                <span class="input-group-text">.00</span>
+              </div>
+              <div class="input-group mb-0">
+                <input type="text" class="form-control" placeholder="Qidiruv so'zi">
+                <button class="btn btn-primary" type="button"><i class="bi bi-search"></i> Qidirish</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Validation states -->
+        <div class="col-12 col-xl-6">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Tekshiruv holatlari</h2>
+              <p>To'g'ri va xato kiritilgan maydonlar</p>
+            </div>
+            <div class="panel-body">
+              <div class="mb-3">
+                <label class="form-label">To'g'ri kiritilgan</label>
+                <input type="text" class="form-control is-valid" value="azamatjon">
+                <div class="valid-feedback">Ajoyib! Barchasi to'g'ri.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Xato kiritilgan</label>
+                <input type="text" class="form-control is-invalid" value="123">
+                <div class="invalid-feedback">Iltimos, to'g'ri qiymat kiriting.</div>
+              </div>
+              <div class="mb-0">
+                <label class="form-label">Bloklangan maydon</label>
+                <input type="text" class="form-control" value="Tahrirlab bo'lmaydi" disabled>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form layout example -->
+      <div class="row">
+        <div class="col-12">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Ariza shakli namunasi</h2>
+              <p>Ustunlarga bo'lingan to'liq forma</p>
+            </div>
+            <div class="panel-body">
+              <form class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Ism</label>
+                  <input type="text" class="form-control" placeholder="Azamatjon">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Familiya</label>
+                  <input type="text" class="form-control" placeholder="Abdulazizov">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label">Shahar</label>
+                  <input type="text" class="form-control" placeholder="Busan">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label">Viloyat</label>
+                  <select class="form-select">
+                    <option>Busan</option>
+                    <option>Seul</option>
+                    <option>Toshkent</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label">Pochta indeksi</label>
+                  <input type="text" class="form-control" placeholder="48000">
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agree">
+                    <label class="form-check-label" for="agree">
+                      Foydalanish shartlariga roziman
+                    </label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="button" class="btn btn-primary">Yuborish</button>
+                  <button type="button" class="btn btn-outline-secondary">Bekor qilish</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      © 2026 DashboardKit Demo — Bootstrap 5 amaliy loyiha.
+    </footer>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
